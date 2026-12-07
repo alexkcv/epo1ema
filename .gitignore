@@ -1,0 +1,12 @@
+# Build outputs and caches
+build/
+.gradle/
+.kotlin/
+local.properties
+# Build tools downloaded into the project (several GB)
+toolchain/
+# Signing key and its passwords: NEVER commit, keep a backup elsewhere
+keystore/
+keystore.properties
+# Finished APKs copied for installing
+dist/
